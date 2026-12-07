@@ -6,10 +6,9 @@ The original PC `Fallout3.exe` is statically recompiled to native ARM64 code: no
 stands in for Windows, Direct3D 9 (rendered through Vulkan) and DirectSound. It is the same recompiler and platform
 layer as [fnvOunce](https://github.com/Bugel/fnvOunce), the Fallout: New Vegas port.
 
-**Status:** version 1.11. Playable, work in progress. Tested through the start of the game (Vault 101), with the intro
-movies. The five DLCs load when they are in `Data`.
+**Status:** version 1.11.
 
-You need your own PC copy of the game. This project contains no game files.
+You need your own PC copy of the game preferably from GOG. This project contains no game files.
 
 ## Setup
 
