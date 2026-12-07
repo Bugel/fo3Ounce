@@ -1,0 +1,14 @@
+Copyright (c) 2026 SgtMetz and contributors
+
+Scope of the GPL-3.0 licence in LICENSE
+
+This licence covers only the original work of this project's contributors: the
+recompiler, the platform layer, the tools and the documentation.
+
+It grants no rights in Fallout 3, its program (Fallout3.exe), its data files, or
+anything generated from them (for example the lifted sources in out/). Those
+belong to their owners, and none of them are in this repository.
+
+Names, types and layouts that come from f3_decomp
+(https://github.com/momusdigital/f3_decomp) are public domain (CC0 1.0) and are
+not relicensed here. Third-party tools and libraries keep their own licences.
